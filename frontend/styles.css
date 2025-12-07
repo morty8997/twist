@@ -1,0 +1,14 @@
+:root{ --bg:#FBFBFA; --crystal:#4FA3D1; --accent:#E68CA4; --ink:#1b1b1b; }
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto; background:var(--bg);color:var(--ink)}
+.topbar{height:64px;display:flex;align-items:center;gap:12px;padding:8px 14px;background:transparent;position:sticky;top:0;z-index:10}
+.logo{height:44px;width:44px;border-radius:8px;object-fit:cover}
+.brand{font-weight:800;color:var(--crystal);letter-spacing:0.6px}
+.menu{margin-left:auto;text-decoration:none;color:var(--ink);font-weight:700}
+.hero{height:52vh;min-height:300px;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(79,163,209,0.06),rgba(230,140,164,0.03))}
+#scene{width:100%;height:100%;display:block}
+.hero-overlay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;padding:12px}
+.btn{display:inline-block;padding:10px 16px;background:linear-gradient(90deg,var(--crystal),var(--accent));color:white;border-radius:999px;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:12px;max-width:1000px;margin:0 auto}
+.card{background:white;border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(20,20,30,0.06);display:flex;flex-direction:column;align-items:center}
+.thumb{height:140px;width:100%;border-radius:8px;background-size:cover;background-position:center;margin-bottom:12px}

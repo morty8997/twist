@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: twisted-backend
+    env: node
+    region: oregon
+    branch: main
+    buildCommand: 'cd backend && npm install'
+    startCommand: 'cd backend && node server.js'
+    autoDeploy: true
+    envVars:
+      - key: SHOP_NAME
+        dynamic: true
+      - key: SHOPIFY_STOREFRONT_TOKEN
+        dynamic: true
+      - key: ADMIN_API_KEY
+        dynamic: true
+      - key: ALLOWED_ORIGINS
+        dynamic: true
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: '4000'
+staticSites:
+  - type: static_site
+    name: twisted-frontend
+    region: oregon
+    branch: main
+    publishPath: 'frontend'
